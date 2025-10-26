@@ -20,5 +20,4 @@ A desktop application built using Python and PyQt5 for encrypting and decrypting
 ## How to Run
 ```bash
 python main.py
-```bash
-python main.py
+
