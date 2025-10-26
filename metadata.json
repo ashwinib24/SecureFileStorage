@@ -1,0 +1,30 @@
+{
+    "finalt.jpg.enc": {
+        "original_file": "finalt.jpg",
+        "encrypted_file": "finalt.jpg.enc",
+        "sha256": "2d03d1843fd51901d55f0335ddb1d1614864b372582746d971dd60b6f3314eb6",
+        "size_bytes": 21251324,
+        "encrypted_on": "2025-10-15 19:40:03"
+    },
+    "C:/Users/user/Downloads/tryit.jpg.enc": {
+        "original_file": "tryit.jpg",
+        "encrypted_file": "tryit.jpg.enc",
+        "sha256": "9124111347fed1b568133396a81766a9009cb8dfdea5a9db0ec7ac9e4350939e",
+        "size_bytes": 66886,
+        "encrypted_on": "2025-10-15 19:43:39"
+    },
+    "C:/Users/user/Downloads/Pic 1.jpg.enc": {
+        "original_file": "Pic 1.jpg",
+        "encrypted_file": "Pic 1.jpg.enc",
+        "sha256": "17c9d2b5bb6644b9ec658edea192cd9dde234f7216123a5cd1e76b2918e8fc90",
+        "size_bytes": 93335,
+        "encrypted_on": "2025-10-15 21:22:25"
+    },
+    "C:/Users/user/Downloads/bud4stu.jpg.enc": {
+        "original_file": "bud4stu.jpg",
+        "encrypted_file": "bud4stu.jpg.enc",
+        "sha256": "7b988e2248d9ce49a542f05e78685f790e0a2a05d217ec7070e6aa96193a392b",
+        "size_bytes": 85515,
+        "encrypted_on": "2025-10-16 20:07:00"
+    }
+}
